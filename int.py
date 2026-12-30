@@ -1,1 +1,1 @@
-import numpy as npg
+import numpy as np
